@@ -2,7 +2,7 @@ package org.example.main_order_page;
 
 import org.openqa.selenium.By;
 
-public class Main_page {
+public class MainPage {
     private final String url = "https://qa-scooter.praktikum-services.ru/";
     // Первая кнопка "Заказать" - в шапке сайта
     private final By buttonMakeOrderHeader = By.xpath(".//div[@class='Header_Nav__AGCXC']/button[text()='Заказать']");
