@@ -2,7 +2,7 @@ package org.example.main_order_page;
 
 import org.openqa.selenium.By;
 
-public class Order_page {
+public class OrderPage {
     // Поля для первой страницы формы заказа:
     // - Поле Имя
     By firstName = By.xpath(".//input[@placeholder='* Имя']");
@@ -12,9 +12,9 @@ public class Order_page {
     By secondName = By.xpath(".//input[@placeholder='* Фамилия']");
     // Текст валидации для поля Фамилия
     By secondNameValidationText = By.xpath(".//div[text()='Введите корректную фамилию']");
-    // - Поле Адрес: куда привезти
+    // - Поле Адрес: куда привезти заказ
     By location = By.xpath(".//input[@placeholder='* Адрес: куда привезти заказ']");
-    // Текст валидации для поля Адрес: куда привезти (текст предположительный, т.к. валидация этого поля не работает)
+    // Текст валидации для поля Адрес: куда привезти заказ
     By locationValidationText = By.xpath(".//div[text()='Введите корректный адрес']");
     // - Поле Станция метро
     By metroStation = By.xpath(".//input[@placeholder='* Станция метро']");
